@@ -1,0 +1,153 @@
+
+.navbar {
+    background: #172554;
+    color: white;
+    padding: 18px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.cart {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 18px;
+}
+
+.heading {
+    text-align: center;
+    margin: 30px 0;
+    color: #172554;
+}
+
+.filterSection {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px;
+}
+
+.search {
+    padding: 12px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.select {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.productContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    padding: 20px 35px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
+}
+
+.image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: 0.5s;
+    &:hover{
+        transform: scale(1.1);
+    }
+}
+
+.details {
+    padding: 15px;
+}
+
+.title {
+    font-size: 19px;
+    margin: 5px 0;
+    color: #172554;
+}
+
+.description {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.5;
+    min-height: 40px;
+}
+
+.rating {
+    color: #f59e0b;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #16a34a;
+}
+
+.oldPrice {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 14px;
+    margin-left: 8px;
+}
+
+.button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background:  #0a35c1;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    &:hover{
+        background: #2563eb;
+    }
+}
+
+.view {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #0a35c1;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.5s;
+    a{
+        text-decoration: none;
+        color: #ffffffff;
+    }
+    &:hover{
+        background: #2563eb;
+    }
+}   
+
+.noProducts {
+    text-align: center;
+}

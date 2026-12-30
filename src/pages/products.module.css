@@ -1,0 +1,49 @@
+
+.main {
+    font-family: Arial, sans-serif;
+    background: #f8fafc;
+    min-height: 100vh;
+}
+
+.hero {
+    background: linear-gradient(120deg, #172554, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.title {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.description {
+    font-size: 16px;
+    color: #dbeafe;
+}
+
+.navContainer {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 25px;
+}
+
+.navLink {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    background: white;
+    color: #172554;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 17px;
+    font-weight: bold;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.10);
+}
+
+.content {
+    padding: 10px 25px 40px;
+}
