@@ -20,7 +20,7 @@
     font-size: 15px;
 }
 
-/* Cart List */
+
 
 .cartList {
     display: flex;
@@ -42,7 +42,7 @@
     flex-wrap: wrap;
 }
 
-/* Product Image */
+
 
 .imageContainer {
     width: 150px;
@@ -61,7 +61,7 @@
     box-sizing: border-box;
 }
 
-/* Product Details */
+
 
 .productDetails {
     flex: 1;
@@ -97,7 +97,6 @@
     font-weight: bold;
 }
 
-/* Stock */
 
 .stock {
     color: #16a34a;
@@ -115,7 +114,6 @@
     border-radius: 50%;
 }
 
-/* Remove Button */
 
 .actionContainer {
     display: flex;
@@ -135,7 +133,6 @@
     cursor: pointer;
 }
 
-/* Empty Cart */
 
 .emptyCart {
     background: #ffffff;
@@ -154,7 +151,7 @@
     margin-bottom: 15px;
 }
 
-/* Payment Section */
+
 
 .paymentContainer {
     display: flex;
