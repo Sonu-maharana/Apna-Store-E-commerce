@@ -1,5 +1,5 @@
 
-import React, { useContext, useState } from "react";
+import React, { useContext, useEffect, useState } from "react";
 import { cartContect } from "../../context/CartContextProvider";
 
 import {
@@ -16,7 +16,12 @@ const CartDisplay = () => {
 
     const [payNow, setPayNow] = useState(false);
 
-    const { cartData, filterCart, totalAmount } = useContext(cartContect);
+    const { cartData, filterCart, totalAmount, fetchProduct, deleteProduct } = useContext(cartContect);
+
+
+    useEffect(()=>{
+        fetchProduct();
+    },[])
 
     return (
         <div className={styles.container}>
@@ -87,7 +92,7 @@ const CartDisplay = () => {
                             <div className={styles.actionContainer}>
                                 <button
                                     className={styles.removeBtn}
-                                    onClick={() => filterCart(product)}
+                                    onClick={() =>{ filterCart(product), deleteProduct(product.id)}}
                                 >
                                     <FaTrash /> Remove
                                 </button>

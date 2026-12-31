@@ -54,15 +54,39 @@ const CartContextProvider = ({ children }) => {
         }
     }
 
+    let fetchProduct = async () => {
+        try {
+            let response = await fetch(`${Base_url}/products`);
+            let responceData = await response.json();
+            setDetails({ ...details, products: responceData });
+        }
+        catch (error) {
+            setDetails({ ...details, message: error.message });
+        }
+    }
+
+    let deleteProduct = async (id) => {
+        try {
+            let responce = await fetch(`${Base_url}/products/${id}`, {
+                method: "DELETE",
+            });
+            console.log(responce);
+            setDetails({ ...details, status: responce.status });
+        }
+        catch (error) {
+            setDetails({ ...details, message: error.message });
+        }
+    }
 
     let handleStatusAndMessage = () => {
-        setDetails({...details, status: null, message: null});
+        setDetails({ ...details, status: null, message: null });
     }
 
     return (
-        <cartContect.Provider value={{ cartData, cartHandle, filterCart, totalAmount, addProduct,
-            handleStatusAndMessage, status, products, message
-         }}>
+        <cartContect.Provider value={{
+            cartData, cartHandle, filterCart, totalAmount, addProduct,
+            handleStatusAndMessage, status, products, message, fetchProduct, deleteProduct
+        }}>
             {children}
         </cartContect.Provider>
     )
