@@ -1,77 +1,45 @@
 {
   "products": [
     {
-      "id": "T5UwEhZgd2Y",
-      "title": "Smart Watch",
-      "category": "Electronics",
-      "description": "Smart watch with fitness tracking and heart rate monitoring.",
-      "price": 1999,
-      "oldPrice": 2999,
-      "rating": 4.2,
-      "reviews": 95,
-      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+      "id": "pUA_GjV9pwc",
+      "title": "Sunglasses",
+      "category": "Accessories",
+      "description": "Trendy sunglasses with UV protection.",
+      "price": 799,
+      "oldPrice": 1299,
+      "rating": 4.4,
+      "reviews": 72,
+      "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500"
     },
     {
-      "id": "t61ciHnlWbo",
-      "title": "Running Shoes",
-      "category": "Fashion",
-      "description": "Comfortable running shoes suitable for everyday activities.",
+      "id": "zsmGUi47TGk",
+      "title": "Men's Sneakers",
+      "category": "Footwear",
+      "description": "Trendy sneakers designed for daily activities.",
       "price": 1499,
       "oldPrice": 2499,
       "rating": 4.7,
       "reviews": 210,
       "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
-    },
-    {
-      "id": "0bnwu0PuTtE",
-      "title": "Men's T-Shirt",
-      "category": "Fashion",
-      "description": "Stylish cotton T-shirt with a comfortable regular fit.",
-      "price": 599,
-      "oldPrice": 999,
-      "rating": 4.1,
-      "reviews": 80,
-      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500"
-    },
-    {
-      "id": "2II52JYBkXg",
-      "title": "Women's Handbag",
-      "description": "Stylish handbag for everyday use.",
-      "price": 999,
-      "oldPrice": 1599,
-      "rating": 4.3,
-      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500"
-    },
-    {
-      "id": "SssnaMUhaTo",
-      "title": "Women's Shoes",
-      "description": "Comfortable and fashionable footwear.",
-      "price": 1199,
-      "oldPrice": 1999,
-      "rating": 4.6,
-      "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=500"
-    },
-    {
-      "id": "CsOkh2aa2BQ",
-      "title": "Women's Sunglasses",
-      "description": "Trendy sunglasses with UV protection.",
-      "price": 599,
-      "oldPrice": 999,
-      "rating": 4.2,
-      "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500"
-    },
-    {
-      "id": "5WPFBFC3M40",
-      "title": "Men's Casual Shirt",
-      "category": "Clothing",
-      "description": "Premium cotton casual shirt for everyday comfort.",
-      "price": 899,
-      "oldPrice": 1499,
-      "rating": 4.5,
-      "reviews": 120,
-      "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=500"
     }
   ],
-  "shiping": [],
+  "userMessage": [
+    {
+      "name": "Sonu Maharana",
+      "email": "sonuma707@gmail.com",
+      "phone": "35453445453",
+      "subject": "asdfasdfas",
+      "message": "dsgfsdfg",
+      "id": "uAbVgRl_3ig"
+    },
+    {
+      "name": "Sonu Maharana",
+      "email": "sonuma707@gmail.com",
+      "phone": "35453445453",
+      "subject": "searching for job",
+      "message": "I am loking for a java and react developer job. where i can imlement my skils on a realtime project.",
+      "id": "lGyErrM4ttI"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }
