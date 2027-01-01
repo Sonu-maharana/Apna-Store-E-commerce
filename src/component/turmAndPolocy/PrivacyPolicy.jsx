@@ -98,7 +98,7 @@ const PrivacyPolicy = () => {
         <h1 style={styles.heroTitle}>Privacy Policy</h1>
 
         <p style={styles.heroText}>
-          Your privacy matters to us. Learn how SONU MART
+          Your privacy matters to us. Learn how APNA MART
           collects, uses, and protects your information.
         </p>
 
@@ -111,10 +111,10 @@ const PrivacyPolicy = () => {
       <div style={styles.contentContainer}>
 
         <div style={styles.introCard}>
-          <h2>Welcome to SONU MART!</h2>
+          <h2>Welcome to APNA MART!</h2>
 
           <p>
-            This Privacy Policy explains how SONU MART may collect,
+            This Privacy Policy explains how APNA MART may collect,
             use, store, and share your personal information when
             you visit our website or use our services.
           </p>
@@ -161,19 +161,19 @@ const PrivacyPolicy = () => {
           </p>
 
           <p>
-            Email: support@sonumart.com
+            Email: support@apnamart.com
           </p>
 
-          <Link to="/contactUs" style={styles.contactBtn}>
+          {/* <Link to="/contactUs" style={styles.contactBtn}>
             Contact Us
-          </Link>
+          </Link> */}
         </div>
 
         {/* Back Button */}
         <div style={styles.backContainer}>
-          <Link to="/" style={styles.backBtn}>
+          {/* <Link to="/" style={styles.backBtn}>
             <FaArrowLeft /> Back to Home
-          </Link>
+          </Link> */}
         </div>
 
       </div>

@@ -29,7 +29,7 @@ const Profile = () => {
                 <Link to = "/product/profiledata"><CgProfile style={profileLogoCss} /></Link>
             </li>
             <li>
-                <Link><MdOutlineDensityMedium /></Link>
+                <Link to = "/product/manuToggle" ><MdOutlineDensityMedium /></Link>
             </li>
         </ul>
     )

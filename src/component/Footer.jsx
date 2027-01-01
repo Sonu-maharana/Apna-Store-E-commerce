@@ -1,6 +1,6 @@
 
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, Outlet } from "react-router-dom";
 
 import {
     FaShoppingBag,
@@ -181,7 +181,7 @@ const Footer = () => {
 
                     <h2 style={styles.logo}>
                         <FaShoppingBag style={styles.logoIcon} />
-                        SONU MART
+                        APNA MART
                     </h2>
 
                     <p style={styles.description}>
@@ -381,7 +381,7 @@ const Footer = () => {
             <div style={styles.bottom}>
 
                 <p style={styles.copyright}>
-                    © {new Date().getFullYear()} SONU MART.
+                    © {new Date().getFullYear()} APNA MART.
                     All Rights Reserved.
                 </p>
 
@@ -391,9 +391,10 @@ const Footer = () => {
                         Privacy Policy
                     </Link>
 
-                    <Link to="/terms" style={styles.bottomLink}>
+                    <Link to="" style={styles.bottomLink}>
                         Terms & Conditions
                     </Link>
+
 
                 </div>
 

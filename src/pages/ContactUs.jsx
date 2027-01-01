@@ -1,5 +1,5 @@
 
-import React, { useState } from "react";
+import React, { useContext, useState } from "react";
 
 import {
     FaMapMarkerAlt,
@@ -10,8 +10,12 @@ import {
 } from "react-icons/fa";
 
 import styles from "./contactUs.module.css";
+import { cartContect } from "../context/CartContextProvider";
 
 const ContactUs = () => {
+    
+    //calling context
+    let {addUserMessage} = useContext(cartContect);
 
     // State Management
     const [formData, setFormData] = useState({
@@ -55,6 +59,7 @@ const ContactUs = () => {
             subject: "",
             message: ""
         });
+        addUserMessage(formData)
     };
 
 

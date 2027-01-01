@@ -82,10 +82,57 @@ const CartContextProvider = ({ children }) => {
         setDetails({ ...details, status: null, message: null });
     }
 
+    let editProduct = async (productData) => {
+        try {
+            let response = await fetch(`${Base_url}/products${id}`, {
+                method: "PUT",
+                headers: {
+                    "content-type": "application/json"
+                },
+                body: JSON.stringify(productData),
+            });
+            console.log(response);
+            setDetails({ ...details, status: response.status, message: "Product edited successfuly" });
+        }
+        catch (error) {
+            console.log(error.message);
+            setDetails({ ...details, message: error.message });
+        }
+    }
+
+    let addUserMessage = async (userMessage) => {
+        try {
+            let response = await fetch(`${Base_url}/userMessage`, {
+                method: "POST",
+                headers: {
+                    "content-type": "application/json"
+                },
+                body: JSON.stringify(userMessage),
+            });
+            console.log(response);
+            setDetails({ ...details, status: response.status, message: "Product Added successfuly" });
+        }
+        catch (error) {
+            console.log(error.message);
+            setDetails({ ...details, message: error.message });
+        }
+    }
+
     return (
         <cartContect.Provider value={{
-            cartData, cartHandle, filterCart, totalAmount, addProduct,
-            handleStatusAndMessage, status, products, message, fetchProduct, deleteProduct
+            cartData,
+            cartHandle,
+            filterCart,
+            totalAmount,
+            addProduct,
+            handleStatusAndMessage,
+            status,
+            products,
+            message,
+            fetchProduct,
+            deleteProduct,
+            editProduct,
+            addUserMessage
         }}>
             {children}
         </cartContect.Provider>

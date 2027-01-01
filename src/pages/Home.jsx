@@ -284,16 +284,15 @@ const Home = () => {
                             >
                                 <FaShoppingCart /> Add To Cart
                             </button>
-
-                            <button className={styles.view}>
-                                <Link
+                                <button className={styles.view}>
+                                    <Link
                                     to={`/singleProduct/${product.id}`}
                                     state={product}
+                                    className={styles.viewCon}
                                 >
                                     View Product
                                 </Link>
-                            </button>
-
+                                </button>
                         </div>
 
                     </div>

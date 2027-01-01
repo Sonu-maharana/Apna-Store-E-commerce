@@ -14,6 +14,9 @@ import PrivacyPolicy from "../component/turmAndPolocy/PrivacyPolicy";
 import CartDisplay from "../component/cartDisplay/CartDisplay";
 import SingleProduct from "../pages/product/SingleProduct";
 import Payment from "../component/payment/Payment";
+import UpdateCartData from "../component/updateCartData/UpdateCartData";
+import ManuToggle from "../component/manuToggle/ManuToggle";
+import Wishlist from "../component/manuToggle/manuPages/Wishlist";
 
 
 
@@ -44,7 +47,13 @@ const RouteData = createBrowserRouter([
                     },
                     {
                         element: <KidesProducts />,
-                        path: "/product/kides"
+                        path: "/product/kides",
+                        children: [
+                            {
+                                element: <UpdateCartData />,
+                                path: "/product/kides/updataCartData/:id"
+                            }
+                        ]
                     },
                     {
                         index: true,
@@ -58,6 +67,14 @@ const RouteData = createBrowserRouter([
                     {
                         element: <ProfileData />,
                         path: "/product/profiledata"
+                    },
+                    {
+                        element: <ManuToggle />,
+                        path: "/product/manuToggle",
+                    },
+                    {
+                        element: <Wishlist />,
+                        path: "/product/manuToggle/wishList"
                     }
                 ]
             },
@@ -74,12 +91,10 @@ const RouteData = createBrowserRouter([
             {
                 element: <Footer />,
                 path: "/footer",
-                children: [
-                    {
-                        element: <PrivacyPolicy />,
-                        path: "/footer/privacyPolocy"
-                    }
-                ]
+            },
+            {
+                element: <PrivacyPolicy />,
+                path: "/footer/privacyPolocy"
             },
             {
                 element: <SingleProduct />,

@@ -3,6 +3,7 @@ import React, { useContext } from "react";
 import { FaStar, FaShoppingCart } from "react-icons/fa";
 import { cartContect } from "../../context/CartContextProvider";
 import styles from "./manModuleCss.module.css";
+import { Link } from "react-router-dom";
 
 const MansProducts = () => {
 
@@ -185,6 +186,15 @@ const MansProducts = () => {
 
                             </button>
 
+                            <button className={styles.view}>
+                                    <Link
+                                    to={`/singleProduct/${product.id}`}
+                                    state={product}
+                                    className={styles.viewCon}
+                                >
+                                    View Product
+                                </Link>
+                                </button>
                         </div>
 
                     </div>

@@ -10,15 +10,17 @@ const Cart = () => {
     let cartCss = {
         color: "#ffff",
         cursor: "pointer",
-        fontSize: "20px",
+        fontSize: "23px",
     }
 
     let cartSup = {
         color: "#ff2a2a",
-        padding: "5px 0px",
+        padding: "2px 4px",
         fontWaight: "bold",
         fontSize: "15px",
-        fontFamily: "Arial"
+        fontFamily: "Arial",    
+        backgroundColor: "#ffff",
+        borderRadius: "30%",
     }
   return (
     <div >
